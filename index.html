@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subrat Barik | Cybersecurity Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+background:#020617;
+color:#00ff9c;
+font-family:'Share Tech Mono',monospace;
+overflow-x:hidden;
+}
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+background:#020617;
+padding:12px 30px;
+border-bottom:1px solid #00ff9c33;
+z-index:10
+}
+
+nav span{color:#38bdf8}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center
+}
+
+.hero h1{font-size:56px;margin-bottom:10px}
+.hero p{color:#38bdf8}
+
+button{
+margin-top:25px;
+padding:12px 26px;
+background:#00ff9c;
+border:none;
+border-radius:6px;
+font-family:inherit;
+cursor:pointer
+}
+
+section{
+padding:80px 10%;
+max-width:1100px;
+margin:auto
+}
+
+h2{color:#38bdf8;margin-bottom:20px}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:20px
+}
+
+.card{
+border:1px solid #00ff9c33;
+padding:20px;
+border-radius:10px;
+background:#020617
+}
+
+.card:hover{background:#03121d}
+
+.skills span{
+display:inline-block;
+padding:8px 14px;
+margin:6px;
+border:1px solid #00ff9c55;
+border-radius:6px
+}
+
+/* terminal */
+
+.terminal{
+background:black;
+padding:25px;
+border-radius:10px;
+color:#00ff9c;
+font-size:15px;
+line-height:1.7;
+border:1px solid #00ff9c44
+}
+
+.cursor{animation:blink 1s infinite}
+
+@keyframes blink{
+0%{opacity:1}
+50%{opacity:0}
+100%{opacity:1}
+}
+
+/* attack map */
+
+.map{
+height:420px;
+background:radial-gradient(circle at center,#0f172a,#020617);
+position:relative;
+overflow:hidden;
+border:1px solid #00ff9c33;
+border-radius:10px
+}
+
+.attack{
+position:absolute;
+width:6px;
+height:6px;
+background:#ff3b3b;
+border-radius:50%;
+animation:move 6s linear infinite
+}
+
+@keyframes move{
+0%{transform:translate(0,0)}
+100%{transform:translate(900px,320px)}
+}
+
+/* SOC dashboard */
+
+.soc{
+background:black;
+padding:20px;
+border-radius:10px;
+border:1px solid #00ff9c33
+}
+
+.log{
+color:#00ff9c;
+font-size:14px;
+margin:6px 0
+}
+
+.alert{color:#ff3b3b}
+.success{color:#22c55e}
+
+footer{
+text-align:center;
+padding:30px;
+color:#38bdf8
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+Subrat Barik <span>|  SOC Analyst & Penetration Tester</span>
+</nav>
+
+<div class="hero">
+<h1>> root@subrat:~$</h1>
+<p>Cybersecurity Analyst • Penetration Tester • Bug Bounty Hunter • SOC Analyst</p>
+<button onclick="scrollToSection()">Access Portfolio</button>
+</div>
+
+<section>
+<h2>Terminal</h2>
+<div class="terminal" id="terminal"></div>
+</section>
+
+<section>
+<h2>Live Cyber Attack Map</h2>
+<div class="map" id="map"></div>
+</section>
+
+<section>
+<h2>SOC Monitoring Dashboard</h2>
+<div class="soc" id="soc"></div>
+</section>
+
+<section>
+<h2>Technical Skills</h2>
+<div class="skills">
+<span>Burp Suite</span>
+<span>Nmap</span>
+<span>Metasploit</span>
+<span>OpenVAS</span>
+<span>Wireshark</span>
+<span>Python</span>
+<span>Linux</span>
+<span>SIEM Monitoring</span>
+<span>Incident Response</span>
+<span>Threat Detection</span>
+<span>OWASP Top 10</span>
+</div>
+</section>
+
+<section>
+<h2>Bug Bounty Findings</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Stored XSS</h3>
+<p>Persistent XSS discovered in product review system allowing malicious script execution.</p>
+</div>
+
+<div class="card">
+<h3>IDOR</h3>
+<p>Improper API authorization exposing other user profile data.</p>
+</div>
+
+<div class="card">
+<h3>Security Misconfiguration</h3>
+<p>Exposed configuration files revealing sensitive environment variables.</p>
+</div>
+
+<div class="card">
+<h3>Subdomain Enumeration</h3>
+<p>Identified hidden subdomains and staging environments during reconnaissance.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Projects</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Python Network Scanner</h3>
+<p>Custom tool for scanning open ports and vulnerable services.</p>
+</div>
+
+<div class="card">
+<h3>Honeypot Detection Tool</h3>
+<p>Python script to identify honeypot environments during reconnaissance.</p>
+</div>
+
+<div class="card">
+<h3>Network Traffic Analysis</h3>
+<p>Wireshark based packet analysis for detecting suspicious activity.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Experience</h2>
+
+<div class="card">
+<h3>Independent Security Researcher</h3>
+<p>Sep 2025 – Present</p>
+<p>Bug bounty research and freelance VAPT testing.</p>
+</div>
+
+<div class="card" style="margin-top:15px">
+<h3>Cybersecurity Intern</h3>
+<p>Particle14 | Jul 2025 – Sep 2025</p>
+<p>Worked on vulnerability assessments, network scanning and security testing.</p>
+</div>
+
+
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>Email: bariksubrat817@gmail.com</p>
+<p>LinkedIn: 
+<a href="https://www.linkedin.com/in/subrat-barik-a7894024b" target="_blank">
+LinkedIn: https://www.linkedin.com/in/subrat-barik-a7894024b
+
+</a>
+</p>
+</section>
+
+<footer>
+© 2026 Subrat Barik | Cybersecurity Portfolio
+</footer>
+
+<script>
+
+function scrollToSection(){
+window.scrollTo({top:window.innerHeight,behavior:'smooth'})
+}
+
+/* terminal typing */
+
+const terminalLines=[
+"initializing security profile...",
+"loading penetration testing modules...",
+"burp suite loaded",
+"nmap scanning module loaded",
+"metasploit exploitation framework loaded",
+"wireshark packet analysis ready",
+"python automation scripts ready",
+"starting vulnerability scan...",
+"scan complete ✔"
+]
+
+let i=0
+const terminal=document.getElementById('terminal')
+
+function typeLine(){
+if(i<terminalLines.length){
+terminal.innerHTML+="$ "+terminalLines[i]+"<br>"
+i++
+setTimeout(typeLine,800)
+}else{
+terminal.innerHTML+="<span class='cursor'>█</span>"
+}
+}
+
+typeLine()
+
+/* attack map */
+
+const map=document.getElementById('map')
+
+function createAttack(){
+const dot=document.createElement('div')
+
+dot.classList.add('attack')
+
+dot.style.left=Math.random()*300+'px'
+
+dot.style.top=Math.random()*200+'px'
+
+map.appendChild(dot)
+
+setTimeout(()=>{dot.remove()},6000)
+}
+
+setInterval(createAttack,300)
+
+/* SOC log simulation */
+
+const socLogs=[
+"[INFO] Monitoring network traffic",
+"[INFO] SIEM alert received",
+"[WARNING] Suspicious login attempt detected",
+"[ALERT] Possible brute force attack",
+"[INFO] Packet inspection running",
+"[SUCCESS] Threat blocked by firewall",
+"[INFO] IDS scanning packets",
+"[ALERT] Malware signature detected"
+]
+
+const soc=document.getElementById('soc')
+
+function addLog(){
+const log=document.createElement('div')
+log.classList.add('log')
+
+let text=socLogs[Math.floor(Math.random()*socLogs.length)]
+
+if(text.includes("ALERT")) log.classList.add('alert')
+if(text.includes("SUCCESS")) log.classList.add('success')
+
+log.textContent=text
+
+soc.prepend(log)
+
+if(soc.children.length>12) soc.removeChild(soc.lastChild)
+}
+
+setInterval(addLog,1200)
+
+</script>
+
+</body>
+</html>
